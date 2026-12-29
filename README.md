@@ -1,22 +1,21 @@
 <!--Titulo & Apresentação-->
 <img width="1100" height="20" src="https://github.com/JMBeling/JMBeling/assets/95389587/dd4f29b1-b6ce-4f8a-a0a7-8e70e2273382">
-<h1>Hello, I'm Jaine Beling<br>
-UX/UI Product Designer & Systems Analyst</h1>
+<h1>Olá, sou Jaine Beling<br>
+Estudante de Sistemas de Informação · UX / UI Design <br> ✦ Pesquisadora (IC)</h1>
 <img width="1100" height="20" src="https://github.com/JMBeling/JMBeling/assets/95389587/dd4f29b1-b6ce-4f8a-a0a7-8e70e2273382">
  
-<br> 
-<br>
+
 
 <!--Sobre Mim-->
-<h2>Sobre Mim:</h2>
+<h2>Sobre mim:</h2>
 <img  align="right" width="300"  src="https://github.com/user-attachments/assets/87e25070-4b7d-4660-b5b9-a39f4c3f5788">
-<h3>🎓 Formação: Graduanda no 6º semestre de Sistemas de Informação.
-<br><br>
-🧠 Foco & Visão: Meu objetivo a longo prazo é integrar a psicologia cognitiva e a neurociência ao design de interfaces, criando soluções tecnológicas que verdadeiramente compreendam o comportamento, as limitações e a experiência humana.
-<br><br>
-📚 Metodologia: Sigo uma trajetória de estudos autônoma e estruturada em UI/UX Design (Certificação Profissional do Google) e desenvolvimento de software (Python / Sistemas de Informação), combinando rigor teórico com aplicação prática.
-<br><br>
-💼 Experiência Prática & Comunicação: Minha trajetória prática no ambiente comercial e de atendimento ao público fortaleceu minhas habilidades de comunicação, escuta ativa e facilidade para traduzir necessidades dos clientes em soluções funcionais.</h3>
+<h3>Estudante de Sistemas de Informação (6º semestre, UNINTER), meu interesse está em UX/UI Design e pesquisa, principalmente em Interação Humano-Computador (IHC). <br>
+
+Participo de Iniciação Científica, onde já trabalhei em projetos, publiquei artigos e apresentei pôsteres em eventos acadêmicos.<br>
+ 
+Minha escuta ativa vem de nove anos de atendimento direto ao público, que me ensinaram a ouvir problemas reais antes de propor soluções.<br>
+ 
+Estou em busca de oportunidades em UX/UI, TI, produto e áreas afins, para aprender com profissionais experientes e contribuir com o que já construí. Vamos conversar!</h3>
 
 <br>
 
@@ -60,12 +59,12 @@ Criação de um sistema de design com detalhes tipográficos, paleta de cores co
 <br>
 
 <!-- Skills, Frameworks-->
-<h2>🎨 Product Design</h2>
-<h3>Skills: User Research, Information Architecture, Wireframing, and High-Fidelity Prototyping (Figma).
+<h2>🎨 UX UI Design</h2>
+<h3>Skills: pesquisa com usuários, personas, jornada do usuário, arquitetura de informação, user flows, wireframes, protótipos de alta fidelidade, design system, design de interação, acessibilidade digital.
 <br>
 <br>
 Estudos:<br><br>
-Google UX Design Professional Certificate — Google / Coursera (Em andamento - 2/8 cursos concluídos)<br>
+Google UX Design Professional Certificate — Google / Coursera <a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/K8N5TYNZRCMF" target="_blank">CERTIFICADO</a><br>
 Foundations of User Experience (UX) Design -  <a href="https://www.coursera.org/account/accomplishments/verify/J1HEQPV5DJG2" target="_blank">CERTIFICADO</a><br>
 Start the UX Design Process: Empathize, Define, and Ideate - <a href="https://www.coursera.org/account/accomplishments/verify/4SLIEIN5MRRF" target="_blank">CERTIFICADO</a><br>
 
@@ -109,7 +108,7 @@ Ferramentas de Tecnologia:</h3>
     <div style="display: flex; align-items: flex-start;>
     <table align="center">
       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="40" height="40" />
+        <img src="https://skillicons.dev/icons?i=py" alt="icon" width="40" height="40" />
         <br>Python
       </td>
       <td align="center"  width="96">
