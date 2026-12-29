@@ -8,7 +8,7 @@ Estudante de Sistemas de Informação · UX / UI Design <br> ✦ Pesquisadora (I
 
 <!--Sobre Mim-->
 <h2>Sobre mim:</h2>
-<img  align="right" width="300"  src="https://github.com/user-attachments/assets/87e25070-4b7d-4660-b5b9-a39f4c3f5788">
+
 <h3>Estudante de Sistemas de Informação (6º semestre, UNINTER), meu interesse está em UX/UI Design e pesquisa, principalmente em Interação Humano-Computador (IHC). <br>
 
 Participo de Iniciação Científica, onde já trabalhei em projetos, publiquei artigos e apresentei pôsteres em eventos acadêmicos.<br>
